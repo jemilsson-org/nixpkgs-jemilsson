@@ -17,12 +17,12 @@ stdenv.mkDerivation rec {
   ];
 
   buildInputs = with pkgs; [
-    xorg.libxcb
-    xorg.libX11
-    xorg.libXi
-    xorg.libXrandr
-    xorg.libXcursor
-    xorg.libXfixes
+    libxcb
+    libx11
+    libxi
+    libxrandr
+    libxcursor
+    libxfixes
     libGL
     gtk3
     glib
@@ -37,12 +37,12 @@ stdenv.mkDerivation rec {
     fontconfig
     freetype
     dbus
-    xorg.libXext
-    xorg.libXrender
-    xorg.libXtst
-    xorg.libXdamage
-    xorg.libXcomposite
-    xorg.libXScrnSaver
+    libxext
+    libxrender
+    libxtst
+    libxdamage
+    libxcomposite
+    libxscrnsaver
     alsa-lib
     at-spi2-atk
     at-spi2-core
