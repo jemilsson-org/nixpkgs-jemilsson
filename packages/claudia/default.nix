@@ -9,7 +9,6 @@
 , wayland
 , libxkbcommon
 , libdrm
-, xorg
 , webkitgtk_4_1
 , gtk3
 , glib
@@ -17,13 +16,22 @@
 , pango
 , atk
 , gdk-pixbuf
-, libsoup_2_4
 , libsoup_3
 , openssl
 , nspr
 , nss
 , libnotify
 , libayatana-appindicator
+, libx11
+, libxcomposite
+, libxdamage
+, libxext
+, libxfixes
+, libxrandr
+, libxrender
+, libxtst
+, libxcb
+, libxshmfence
 }:
 
 stdenv.mkDerivation rec {
@@ -54,23 +62,22 @@ stdenv.mkDerivation rec {
     pango
     atk
     gdk-pixbuf
-    libsoup_2_4
     libsoup_3
     openssl
     nspr
     nss
     libnotify
     libayatana-appindicator
-    xorg.libX11
-    xorg.libXcomposite
-    xorg.libXdamage
-    xorg.libXext
-    xorg.libXfixes
-    xorg.libXrandr
-    xorg.libXrender
-    xorg.libXtst
-    xorg.libxcb
-    xorg.libxshmfence
+    libx11
+    libxcomposite
+    libxdamage
+    libxext
+    libxfixes
+    libxrandr
+    libxrender
+    libxtst
+    libxcb
+    libxshmfence
     stdenv.cc.cc.lib
   ];
 
